@@ -1,0 +1,18 @@
+{
+  "name": "player-video-poo",
+  "version": "1.0.0",
+  "description": "Projeto desenvolvido para aplicar os 4 pilares da Programação Orientada a Objetos em TypeScript:\r - **Abstração** → Classes `Video`, `Playlist`, `Player` + interfaces (`Playable`, `Describable`)\r - **Encapsulamento** → Atributos `private` + getters/setters\r - **Herança** → `AdVideo` e `LiveStream` herdam de `Video`\r - **Polimorfismo** → Métodos `play()` e `info()` com comportamentos diferentes em subclasses",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

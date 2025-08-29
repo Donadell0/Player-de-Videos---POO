@@ -11,3 +11,7 @@ Projeto desenvolvido para aplicar os 4 pilares da Programação Orientada a Obje
 1. Instalar dependências:
    ```bash
    npm install
+
+## 🚀 Integrantes da equipe
+1. Gustavo de Moraes Donadello
+2. Mateus Oliveira Milane 

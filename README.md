@@ -12,6 +12,6 @@ Projeto desenvolvido para aplicar os 4 pilares da Programação Orientada a Obje
    ```bash
    npm install
 
-## 🚀 Integrantes da equipe
+## 👥 Integrantes da equipe
 1. Gustavo de Moraes Donadello
 2. Mateus Oliveira Milane 
